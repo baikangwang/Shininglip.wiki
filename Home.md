@@ -21,4 +21,5 @@ The app would involve multiple technologies,
 
 ## Reference
 
-* Face recognition service: <https://www.megvii.com/>
+* Megvii serivce: <https://www.megvii.com/>
+* Face++ : <https://www.faceplusplus.com.cn/>
